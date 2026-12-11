@@ -40,7 +40,7 @@
     "@earendil-works/pi-tui": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.5.2",
+    "@earendil-works/pi-coding-agent": "1.9.1",
     "@types/node": "^24.19.2",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
